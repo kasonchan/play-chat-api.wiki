@@ -1,1 +1,1 @@
-Welcome to the play-chat-api wiki!
+Welcome to the PlayChat API v0.1 wiki!
