@@ -1,5 +1,3 @@
-### Development ###
-
 This application is built with the following:
 - [Scala](http://www.scala-lang.org/) version 2.11.5
 - [SBT](http://www.scala-sbt.org/) version 0.13.7
