@@ -1,7 +1,40 @@
 ### Users ###
 
+Users can be anyone or anything.
+
+#### Field guide ####
+
+Field           | Type      | Description
+----------------|-----------|--------------
+login           | String    | The user-defined login, handle, or alias that this user identifies themselves with. logins are unique. Example: ```"login": "playchatapi"```
+avatar_url      | String    | A HTTP-based URL pointing to the user’s avatar image. Example: ```"avatar_url": ""```
+type            | String    | Identifies the user is admin or normal user. Example: ```"type": "admin"```
+email           | String    | The email that this user identifies themselves with. emails are unique. Example: ```"email": "playchatapi@playchatapi.com"```
+location        | String    | _Nullable_. The user-defined location for this account’s profile. Not necessarily a location nor parseable. Example: ```"location": "playchat"```
+password        | String    | The used-defined password. Example: ```"password": "HelloPlayChatter"```
+confirmed       | Boolean   | When true, indicates that the user has confirmed creating the login. Example: ```"confirmed": true```
+created_at      | Long      | The system datetime that the user account was created on PlayChat. Example: ```"created_at": 1432441527583```
+updated_at      | Long      | The system datetime that the user account was updated on PlayChat. Example: ``` "updated_at": 1432441527583```
+
+
 #### Get a single user ####
 
 ```
 GET /users/:username
+```
+
+##### Response #####
+
+```
+Status: 200 OK
+{
+  “login”: “playchatapi”,
+  “avatar_url”: “”,
+  “type”: “admin”,
+  “email”: “playchatapi@playchatapi.com”,
+  “location”: “playchat”, 
+  “confirmed”: true, 
+  “created_at”: 1432441527583,
+  “updated_at”: 1432441527583
+}
 ```
