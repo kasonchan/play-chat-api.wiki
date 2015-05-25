@@ -1,5 +1,3 @@
-### Users ###
-
 Users can be anyone or anything.
 
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Users#field-guide)
