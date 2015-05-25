@@ -1,0 +1,1 @@
+All data is sent and received as JSON.
