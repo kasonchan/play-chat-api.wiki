@@ -2,4 +2,6 @@
 
 #### Get a single user ####
 
-`GET /users/:username`
+```
+GET /users/:username
+```
