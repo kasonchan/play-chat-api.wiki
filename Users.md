@@ -2,6 +2,10 @@
 
 Users can be anyone or anything.
 
+- [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Users#field-guide)
+- [Get a single user](https://github.com/KasonChan/play-chat-api/wiki/Users#get-a-single-user)
+
+
 #### Field guide ####
 
 Field           | Type      | Description
