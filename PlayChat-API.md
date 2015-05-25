@@ -1,0 +1,10 @@
+# PlayChat API #
+
+Welcome to the PlayChat API v0.1 wiki!
+
+## Table of content ##
+
+- [###Development###](https://github.com/KasonChan/play-chat-api/wiki/Development)
+- [###Users###](https://github.com/KasonChan/play-chat-api/wiki/Users)
+  - [####Get a single user####](https://github.com/KasonChan/play-chat-api/wiki/Users#get-a-single-user)
+- [###Reference###](https://github.com/KasonChan/play-chat-api/wiki/References)
