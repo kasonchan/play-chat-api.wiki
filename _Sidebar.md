@@ -1,3 +1,0 @@
-- Users
-  - Field guide
-  - Get a single user
