@@ -1,7 +1,7 @@
 #### APIs ####
 
-- https://developer.github.com/v3/
-- https://dev.twitter.com/overview/api
+- Github - https://developer.github.com/v3/
+- Twitter - https://dev.twitter.com/overview/api
 
 #### MongoDB ####
 
@@ -14,12 +14,8 @@
 
 #### Play Framework ####
 
-##### Security Headers #####
-
-- https://www.playframework.com/documentation/2.3.x/SecurityHeaders
+- Security Headers - https://www.playframework.com/documentation/2.3.x/SecurityHeaders
 
 #### Tools ####
 
-##### Postman #####
-
-- https://www.getpostman.com/docs
+- Postman - https://www.getpostman.com/docs
