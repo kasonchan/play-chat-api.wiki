@@ -15,6 +15,7 @@
 #### Play Framework ####
 
 - Security Headers - https://www.playframework.com/documentation/2.3.x/SecurityHeaders
+- The Play WS API - https://www.playframework.com/documentation/2.3.x/ScalaWS
 
 #### Tools ####
 
