@@ -3,6 +3,7 @@ Users can be anyone or anything.
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Users#field-guide)
 - [Get a single user](https://github.com/KasonChan/play-chat-api/wiki/Users#get-a-single-user)
 - [Get the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Users#get-the-authenticated-user)
+- [Get all users](https://github.com/KasonChan/play-chat-api/wiki/Users#get-all-users)
 
 #### Field guide ####
 
@@ -61,4 +62,26 @@ Status: 200 OK
   “created_at”: 1432441527583,
   “updated_at”: 1432441527583
 }
+```
+
+#### Get all users ####
+
+```
+GET /users
+```
+
+##### Response #####
+
+```
+Status: 200 OK
+[ {
+  "login" : "playchat",
+  "avatar_url" : "",
+  "type" : "admin",
+  "email" : "playchat@playchat.com",
+  "location" : "playchat",
+  "confirmed" : true,
+  "created_at" : 1432441527583,
+  "updated_at" : 1432441527583
+} ]
 ```
