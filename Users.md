@@ -9,15 +9,15 @@ Users can be anyone or anything.
 
 Field           | Type        | Description
 ----------------|-------------|--------------
-`login`         | `String`    | The user-defined login, handle, or alias that this user identifies themselves with. Logins are unique. Valid length range: **1** - **50**. Example: ```"login": "playchatapi"```
-`avatar_url`    | `String`    | _Nullable_. A HTTP-based URL pointing to the user’s avatar image. Example: ```"avatar_url": ""```
-`type`          | `String`    | Identifies the user is admin or normal user. Default to `user`. Example: ```"type": "admin"```
-`email`         | `String`    | The email that this user identifies themselves with. Emails are unique. Valid format: `([a-zA-Z0-9]+)@([a-zA-Z0-9]+).([a-zA-Z0-9]+)`. Example: ```"email": "playchatapi@playchatapi.com"```
-`location`      | `String`    | _Nullable_. The user-defined location for this account’s profile. Not necessarily a location nor parseable. Example: ```"location": "playchat"```
-`password`      | `String`    | The used-defined password. Valid length range: **8** - **50**. Example: ```"password": "HelloPlayChatter"```
-`confirmed`     | `Boolean`   | When true, indicates that the user has confirmed creating the login. Default to `false`. Example: ```"confirmed": true```
-`created_at`    | `Long`      | The system datetime that the user account was created on PlayChat. Example: ```"created_at": 1432441527583```
-`updated_at`    | `Long`      | The system datetime that the user account was updated on PlayChat. Example: ``` "updated_at": 1432441527583```
+`login`         | `String`    | The user-defined login, handle, or alias that this user identifies themselves with.<br/> Logins are unique.<br/> Valid length range: **1** - **50**.<br/> Example: ```"login": "playchatapi"```
+`avatar_url`    | `String`    | A HTTP-based URL pointing to the user’s avatar image.<br/> _Nullable_.<br/> Example: ```"avatar_url": ""```
+`type`          | `String`    | Identifies the user is admin or normal user.<br/> Default to `user`.<br/> Example: ```"type": "admin"```
+`email`         | `String`    | The email that this user identifies themselves with.<br/> Emails are unique.<br/> Valid format: `([a-zA-Z0-9]+)@([a-zA-Z0-9]+).([a-zA-Z0-9]+)`.<br/> Example: ```"email": "playchatapi@playchatapi.com"```
+`location`      | `String`    | The user-defined location for this account’s profile. Not necessarily a location nor parseable. _Nullable_.<br/> Example: ```"location": "playchat"```
+`password`      | `String`    | The used-defined password.<br/> Valid length range: **8** - **50**.<br/> Example: ```"password": "HelloPlayChatter"```
+`confirmed`     | `Boolean`   | When true, indicates that the user has confirmed creating the login.<br/> Default to `false`.<br/> Example: ```"confirmed": true```
+`created_at`    | `Long`      | The system datetime that the user account was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
+`updated_at`    | `Long`      | The system datetime that the user account was updated on PlayChat.<br/> Example: ``` "updated_at": 1432441527583```
 
 
 #### Get a single user ####
@@ -44,7 +44,7 @@ Status: 200 OK
 
 #### Get the authenticated user ####
 
-You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
+> You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
 ```
 GET /user
