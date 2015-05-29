@@ -9,7 +9,7 @@ Users can be anyone or anything.
 
 Field           | Type        | Description
 ----------------|-------------|--------------
-`login`         | `String`    | The user-defined login, handle, or alias that this user identifies themselves with. logins are unique. Valid length range: **1** - **50**. Example: ```"login": "playchatapi"```
+`login`         | `String`    | The user-defined login, handle, or alias that this user identifies themselves with. Logins are unique. Valid length range: **1** - **50**. Example: ```"login": "playchatapi"```
 `avatar_url`    | `String`    | _Nullable_. A HTTP-based URL pointing to the user’s avatar image. Example: ```"avatar_url": ""```
 `type`          | `String`    | Identifies the user is admin or normal user. Default to `user`. Example: ```"type": "admin"```
 `email`         | `String`    | The email that this user identifies themselves with. Emails are unique. Valid format: `([a-zA-Z0-9]+)@([a-zA-Z0-9]+).([a-zA-Z0-9]+)`. Example: ```"email": "playchatapi@playchatapi.com"```
@@ -43,6 +43,8 @@ Status: 200 OK
 ```
 
 #### Get the authenticated user ####
+
+You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
 ```
 GET /user
