@@ -12,7 +12,7 @@ Field           | Type        | Description
 `login`         | `String`    | The user-defined login, handle, or alias that this user identifies themselves with.<br/> Logins are unique.<br/> Valid length range: **1** - **50**.<br/> Example: ```"login": "playchatapi"```
 `avatar_url`    | `String`    | A HTTP-based URL pointing to the user’s avatar image.<br/> _Nullable_.<br/> Example: ```"avatar_url": ""```
 `type`          | `String`    | Identifies the user is admin or normal user.<br/> Default to `user`.<br/> Example: ```"type": "admin"```
-`email`         | `String`    | The email that this user identifies themselves with.<br/> Emails are unique.<br/> Valid format: `([a-zA-Z0-9]+)@([a-zA-Z0-9]+).([a-zA-Z0-9]+)`.<br/> Example: ```"email": "playchatapi@playchatapi.com"```
+`email`         | `String`    | The email that this user identifies themselves with.<br/> Emails are unique.<br/> Valid format: `([a-zA-Z0-9._]+)@([a-zA-Z0-9._]+)(\.)([a-zA-Z0-9]+)`.<br/> Example: ```"email": "playchatapi@playchatapi.com"```
 `location`      | `String`    | The user-defined location for this account’s profile. Not necessarily a location nor parseable.<br/> _Nullable_.<br/> Example: ```"location": "playchat"```
 `password`      | `String`    | The used-defined password.<br/> Valid length range: **8** - **50**.<br/> Example: ```"password": "HelloPlayChatter"```
 `confirmed`     | `Boolean`   | When true, indicates that the user has confirmed creating the login.<br/> Default to `false`.<br/> Example: ```"confirmed": true```
