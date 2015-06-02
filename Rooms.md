@@ -7,7 +7,7 @@ Users can be anyone or anything.
 
 Field           | Type          | Description
 ----------------|---------------|--------------
-`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> Logins are unique.<br/> Valid length range: **1** - **50**.<br/> Example: ```"login": "playchatapi"```
+`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> Logins are unique.<br/> _Nullable_.<br/> Valid length range: **1** - **50**.<br/> Example: ```"login": "playchatapi"```
 `avatar_url`    | `String`      | A HTTP-based URL pointing to the room’s avatar image.<br/> _Nullable_.<br/> Example: ```"avatar_url": ""```
 `users`         | `Seq[String]` | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": "["playchatapi"]"```
 `privacy`       | `String`     | Privacy setting.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "private"```
