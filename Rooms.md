@@ -1,7 +1,7 @@
 Users can be anyone or anything.
 
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
-- [Get all rooms for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#Get-all-rooms-for-the-authenticated-user)
+- [Get all rooms for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-all-rooms-for-the-authenticated-user)
 - [Create a new room for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#create-a-new-room-for-the-authenticated-user)
 
 #### Field guide ####
