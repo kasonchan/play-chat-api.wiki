@@ -22,14 +22,25 @@ Get all rooms for the authenticated user
 
 > You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
+##### Request #####
+
+###### Route ######
+
 ```
 GET /user/rooms
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 200 OK
+200 OK
+```
+
+###### Body ######
+
+```
 [  {
     "login": "playchatRoom",
     "avatar_url": "",
@@ -47,14 +58,25 @@ Status: 200 OK
 
 Get all public rooms for the specified user
 
+##### Request #####
+
+###### Route ######
+
 ```
 GET /users/:username/rooms
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 200 OK
+200 OK
+```
+
+###### Body ######
+
+```
 [  {
     "login": "playchatRoom",
     "avatar_url": "",
@@ -74,14 +96,25 @@ Create a new room for the authenticated user
 
 > You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
+##### Request #####
+
+###### Route ######
+
 ```
 POST /user/rooms
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 201 Created
+201 Created
+```
+
+###### Body ######
+
+```
 {
     "login": "",
     "avatar_url": "",
