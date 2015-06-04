@@ -2,6 +2,7 @@ Users can be anyone or anything.
 
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
 - [Get all rooms with the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-all-rooms-with-the-authenticated-user)
+- [Create a new room for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#create-a-new-room-for-the-authenticated-user)
 
 #### Field guide ####
 
@@ -19,7 +20,7 @@ Field           | Type          | Description
 > You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
 ```
-GET /rooms
+GET /user/rooms
 ```
 
 ##### Response #####
@@ -37,4 +38,29 @@ Status: 200 OK
     "created_at": 1432441527585,
     "updated_at": 1432441527585
 }  ]
+```
+
+#### Create a new room for the authenticated user ####
+
+> You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
+
+```
+POST /user/rooms
+```
+
+##### Response #####
+
+```
+Status: 201 Created
+{
+    "login": "PlayChatRoom",
+    "avatar_url": "",
+    "users": [
+        "a",
+        "playchat"
+    ],
+    "privacy": "private",
+    "created_at": 1432441527585,
+    "updated_at": 1432441527585
+}
 ```
