@@ -22,14 +22,25 @@ Field           | Type        | Description
 
 #### Get a single user ####
 
+##### Request #####
+
+###### Route ######
+
 ```
 GET /users/:username
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 200 OK
+200 OK
+```
+
+###### Body ######
+
+```
 {
   “login”: “playchatapi”,
   “avatar_url”: “”,
@@ -46,14 +57,25 @@ Status: 200 OK
 
 > You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
+##### Request #####
+
+###### Route ######
+
 ```
 GET /user
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 200 OK
+200 OK
+```
+
+###### Body ######
+
+```
 {
   “login”: “playchatapi”,
   “avatar_url”: “”,
@@ -68,14 +90,24 @@ Status: 200 OK
 
 #### Get all users ####
 
+##### Request #####
+
+###### Route ######
+
 ```
 GET /users
 ```
 
 ##### Response #####
 
+###### Status ######
+
 ```
-Status: 200 OK
+200 OK
+```
+###### Body ######
+
+```
 [ {
   "login" : "playchat",
   "avatar_url" : "",
