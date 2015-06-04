@@ -1,4 +1,5 @@
-This describes the resources that make up the PlayChat API v0.1. 
+This describes the resources that make up the PlayChat API v0.1. The goal of this API is to be RESTful and as simple as needed.
+
 
 - [Current version](https://github.com/KasonChan/play-chat-api/wiki/Overview#current-version)
 - [Schema](https://github.com/KasonChan/play-chat-api/wiki/Overview#schema)
