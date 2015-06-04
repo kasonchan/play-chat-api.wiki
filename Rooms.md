@@ -100,7 +100,7 @@ Get all public rooms in the order of they were created
 ###### Route ######
 
 ```
-GET /user/rooms
+GET /rooms
 ```
 
 ##### Response #####
