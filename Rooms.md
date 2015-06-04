@@ -1,7 +1,7 @@
 Users can be anyone or anything.
 
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
-- [Get all rooms with the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-all-rooms-with-the-authenticated-user)
+- [Get all rooms for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#Get-all-rooms-for-the-authenticated-user)
 - [Create a new room for the authenticated user](https://github.com/KasonChan/play-chat-api/wiki/Rooms#create-a-new-room-for-the-authenticated-user)
 
 #### Field guide ####
@@ -15,7 +15,7 @@ Field           | Type          | Description
 `created_at`    | `Long`        | The system datetime that the room was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
 `updated_at`    | `Long`        | The system datetime that the room was updated on PlayChat.<br/> Example: ``` "updated_at": 1432441527583```
 
-#### Get all rooms with the authenticated user ####
+#### Get all rooms for the authenticated user ####
 
 > You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
 
