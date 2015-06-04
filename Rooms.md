@@ -53,7 +53,7 @@ POST /user/rooms
 ```
 Status: 201 Created
 {
-    "login": "PlayChatRoom",
+    "login": "",
     "avatar_url": "",
     "users": [
         "a",
