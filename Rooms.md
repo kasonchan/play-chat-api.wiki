@@ -3,6 +3,7 @@ Users can be anyone or anything.
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
 - [Get your rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-your-rooms)
 - [Get user rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-user-rooms)
+- [Get all public rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-all-public-rooms)
 - [Create](https://github.com/KasonChan/play-chat-api/wiki/Rooms#create)
 
 #### Field guide ####
@@ -42,7 +43,7 @@ GET /user/rooms
 
 ```
 [  {
-    "login": "playchatRoom",
+    "login": "",
     "avatar_url": "",
     "users": [
       "playchat",
@@ -54,7 +55,7 @@ GET /user/rooms
 }  ]
 ```
 
-#### List user rooms ####
+#### Get user rooms ####
 
 Get all public rooms for the specified user
 
@@ -78,7 +79,7 @@ GET /users/:username/rooms
 
 ```
 [  {
-    "login": "playchatRoom",
+    "login": "PlayChatRoom",
     "avatar_url": "",
     "users": [
       "a",
@@ -86,7 +87,43 @@ GET /users/:username/rooms
     ],
     "privacy": "public",
     "created_at": 1432441527585,
-    "updated_at": 1432441527585
+    "updated_at": 1432441527599
+}  ]
+```
+
+#### Get all public rooms ####
+
+Get all public rooms in the order of they were created
+
+##### Request #####
+
+###### Route ######
+
+```
+GET /user/rooms
+```
+
+##### Response #####
+
+###### Status ######
+
+```
+200 OK
+```
+
+###### Body ######
+
+```
+[  {
+    "login": "PlayChatRoom",
+    "avatar_url": "",
+    "users": [
+      "a",
+      "playchat"
+    ],
+    "privacy": "public",
+    "created_at": 1432441527585,
+    "updated_at": 1432441527599
 }  ]
 ```
 
