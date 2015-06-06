@@ -1,8 +1,8 @@
 # PlayChat API (Under construction) #
 
-Welcome to the PlayChat API v0.1 wiki!
-
 [![Build Status](https://travis-ci.org/KasonChan/play-chat-api.svg?branch=master)](https://travis-ci.org/KasonChan/play-chat-api)
+
+Welcome to the PlayChat API v0.1 wiki!
 
 ## Table of content ##
 
