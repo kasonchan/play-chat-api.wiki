@@ -10,6 +10,7 @@ Welcome to the PlayChat API v0.1 wiki!
   - [Authentication Methods](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods)
 - [Users](https://github.com/KasonChan/play-chat-api/wiki/Users)
 - [Rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms)
+- [Messages](https://github.com/KasonChan/play-chat-api/wiki/Messages)
 - [Development](https://github.com/KasonChan/play-chat-api/wiki/Development)
 - [License](https://github.com/KasonChan/play-chat-api/wiki/License)
 - [References](https://github.com/KasonChan/play-chat-api/wiki/References)
