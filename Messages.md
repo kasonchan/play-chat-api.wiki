@@ -1,7 +1,7 @@
 Messages are the basic atomic building block of all things PlayChat. 
 
 - [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
-- [Get user messages](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-user-messages)
+- [Get user messages](https://github.com/KasonChan/play-chat-api/wiki/Messages#get-user-messages)
 
 #### Field guide ####
 
