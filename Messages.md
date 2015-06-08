@@ -1,0 +1,68 @@
+Messages are the basic atomic building block of all things PlayChat. 
+
+- [Field guide](https://github.com/KasonChan/play-chat-api/wiki/Rooms#field-guide)
+- [Get user messages](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-user-messages)
+
+#### Field guide ####
+
+Field           | Type          | Description
+----------------|---------------|--------------
+`owner`         | `String`      | The user-defined login, handle, or alias that indicating who sent this message.<br/> Valid length range: **1** - **50**.<br/> Example: ```"owner": "playchatapi"```
+`users`         | `Seq[User]`  | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": [ { "login" : "a", "read" : true }, { "login" : "playchat", "read" : true } ]```
+`coordinates`   | `Coordinates` | Represents the geographic location of this message as reported by the user application. The inner coordinates array is formatted as longitude first, then latitude.<br/> *Nullable*.<br/> Example: ```"coordinates": { }```
+`text`          | `String`      | The actual UTF-8 text of the message.<br/> Valid length range: **1** - **1000**.<br/> Example: ```"text": "Hello world!"```
+`created_at`    | `Long`        | The system datetime that the message was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
+
+##### User #####
+
+Field           | Type          | Description
+----------------|---------------|--------------
+`login`         | `String`      | The user-defined login, handle, or alias that this user identifies themselves with.<br/> Logins are unique.<br/> Valid length range: **1** - **50**.<br/> Example: ```"login": "playchatapi"```
+`read`          | `Boolean`     | When true, indicates that the user has read the message.<br/> Default to `false`.<br/> Example: ```"read": true```
+
+##### Coordinates #####
+
+Field           | Type          | Description
+----------------|---------------|--------------
+`coordinates`   | `Seq[Double]` | The longitude and latitude of the message’s location, as an sequence in the form of [longitude, latitude].<br/> Example: ```"coordinates": [0.0, 0.0]```
+
+#### Get user messages ####
+
+Get all messages for the authenticated user
+
+> You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
+
+##### Request #####
+
+###### Route ######
+
+```
+GET /users/:username/messages
+```
+
+##### Response #####
+
+###### Status ######
+
+```
+200 OK
+```
+
+###### Body ######
+
+```
+[  {
+    "owner": "playchatapi",
+    "users": [ {
+      "login": "a",
+      "read": true 
+    }, {
+      "login": "playchat",
+      "read": true
+    } ],
+    "coordinates": {
+      "coordinates": { }
+    }
+    "created_at": 1432441529876
+}  ]
+```
