@@ -163,7 +163,7 @@ PUT /user
   "avatar_url": "",
   "type": "user",
   "email": "playchat@playchat.com",
-  "location": "playchat", 
+  "location": "", 
   "confirmed": true, 
   "created_at": 1432441527583,
   "updated_at": 1432441527583
