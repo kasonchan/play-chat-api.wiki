@@ -5,15 +5,16 @@ Users can be anyone or anything.
 - [Get user rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-user-rooms)
 - [Get all public rooms](https://github.com/KasonChan/play-chat-api/wiki/Rooms#get-all-public-rooms)
 - [Create](https://github.com/KasonChan/play-chat-api/wiki/Rooms#create)
+- [Edit](https://github.com/KasonChan/play-chat-api/wiki/Rooms#edit)
 
 #### Field guide ####
 
 Field           | Type          | Description
 ----------------|---------------|--------------
-`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> _Nullable_.<br/> Valid length range: **0** - **50**.<br/> Example: ```"login": "playchatapi"```
+`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> _Nullable_.<br/> Valid length range: **0** - **50**.<br/> Example: ```"login": "playchatroom"```
 `avatar_url`    | `String`      | A HTTP-based URL pointing to the room’s avatar image.<br/> _Nullable_.<br/> Example: ```"avatar_url": ""```
 `users`         | `Seq[String]` | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": "["a", "playchatapi"]"```
-`privacy`       | `String`     | Privacy setting.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "private"```
+`privacy`       | `String`     | Privacy setting.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "public"```
 `created_at`    | `Long`        | The system datetime that the room was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
 `updated_at`    | `Long`        | The system datetime that the room was updated on PlayChat.<br/> Example: ``` "updated_at": 1432441527583```
 
@@ -42,17 +43,17 @@ GET /user/rooms
 ###### Body ######
 
 ```
-[  {
-    "login": "",
-    "avatar_url": "",
-    "users": [
-      "playchat",
-      "kasnchn"
-    ],
-    "privacy": "private",
-    "created_at": 1432441527585,
-    "updated_at": 1432441527585
-}  ]
+[ {
+  "login": "",
+  "avatar_url": "",
+  "users": [
+    "a",
+    "playchat"
+  ],
+  "privacy": "private",
+  "created_at": 1432441527585,
+  "updated_at": 1432441527585
+} ]
 ```
 
 #### Get user rooms ####
@@ -78,17 +79,17 @@ GET /users/:username/rooms
 ###### Body ######
 
 ```
-[  {
-    "login": "PlayChatRoom",
-    "avatar_url": "",
-    "users": [
-      "a",
-      "playchat"
-    ],
-    "privacy": "public",
-    "created_at": 1432441527585,
-    "updated_at": 1432441527599
-}  ]
+[ {
+  "login": "PlayChatRoom",
+  "avatar_url": "",
+  "users": [
+    "a",
+    "playchat"
+  ],
+  "privacy": "public",
+  "created_at": 1432441527585,
+  "updated_at": 1432441527599
+} ]
 ```
 
 #### Get all public rooms ####
@@ -114,17 +115,17 @@ GET /rooms
 ###### Body ######
 
 ```
-[  {
-    "login": "PlayChatRoom",
-    "avatar_url": "",
-    "users": [
-      "a",
-      "playchat"
-    ],
-    "privacy": "public",
-    "created_at": 1432441527585,
-    "updated_at": 1432441527599
-}  ]
+[ {
+  "login": "PlayChatRoom",
+  "avatar_url": "",
+  "users": [
+    "a",  
+    "playchat"
+  ],
+  "privacy": "public",
+  "created_at": 1432441527585,
+  "updated_at": 1432441527599
+} ]
 ```
 
 #### Create ####
@@ -141,6 +142,18 @@ Create a new room for the authenticated user
 POST /user/rooms
 ```
 
+###### Body ######
+
+```
+{
+  "login": "playchatroom",
+  "users": [
+    "a", 
+    "playchat"
+  ]
+}
+```
+
 ##### Response #####
 
 ###### Status ######
@@ -153,14 +166,72 @@ POST /user/rooms
 
 ```
 {
-    "login": "",
-    "avatar_url": "",
-    "users": [
-        "a",
-        "playchat"
-    ],
-    "privacy": "private",
-    "created_at": 1432441527585,
-    "updated_at": 1432441527585
+  "login": "",
+  "avatar_url": "",
+  "users": [
+    "a",
+    "playchat"
+  ],
+  "privacy": "private",
+  "created_at": 1432441527585,
+  "updated_at": 1432441527585
+}
+```
+
+#### Edit ####
+
+Update the room information
+
+> You must pass [authentication information](https://github.com/KasonChan/play-chat-api/wiki/Authentication-Methods) with your request.
+
+##### Parameters #####
+
+Field           | Type          | Description
+----------------|---------------|--------------
+`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> _Nullable_.<br/> Valid length range: **0** - **50**.<br/> Example: ```"login": "playchatroom"```
+`privacy`       | `String`      | Privacy setting.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "public"```
+
+##### Request #####
+
+###### Route ######
+
+```
+PUT /user/room
+```
+
+###### Body ######
+
+```
+{
+  "login": "playchatroom",
+  "users": [
+    "a", 
+    "playchat"
+  ],
+  "privacy": "public"
+}
+```
+
+##### Response #####
+
+###### Status ######
+
+```
+200 Ok
+```
+
+###### Body ######
+
+```
+{
+  "login": "",
+  "avatar_url": "",
+  "users": [
+    "a",
+    "playchat"
+  ],
+  "privacy": "private",
+  "created_at": 1432441527585,
+  "updated_at": 1432441527585
 }
 ```
