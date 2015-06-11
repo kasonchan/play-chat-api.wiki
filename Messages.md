@@ -9,7 +9,7 @@ Field           | Type          | Description
 ----------------|---------------|--------------
 `owner`         | `String`      | The user-defined login, handle, or alias that indicating who sent this message.<br/> Valid length range: **1** - **50**.<br/> Example: ```"owner": "playchatapi"```
 `users`         | `Seq[User]`  | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": [ { "login" : "a", "read" : true }, { "login" : "playchat", "read" : true } ]```
-`coordinates`   | `Coordinates` | Represents the geographic location of this message as reported by the user application. The inner coordinates array is formatted as longitude first, then latitude.<br/> *Nullable*.<br/> Example: ```"coordinates": { }```
+`coordinates`   | `Coordinates` | Represents the geographic location of this message as reported by the user application. The inner coordinates array is formatted as latitude first, then longitude.<br/> *Nullable*.<br/> Example: ```"coordinates": { }```
 `text`          | `String`      | The actual UTF-8 text of the message.<br/> Valid length range: **1** - **1000**.<br/> Example: ```"text": "Hello world!"```
 `created_at`    | `Long`        | The system datetime that the message was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
 
@@ -24,7 +24,7 @@ Field           | Type          | Description
 
 Field           | Type          | Description
 ----------------|---------------|--------------
-`coordinates`   | `Seq[Double]` | The longitude and latitude of the message’s location, as an sequence in the form of [longitude, latitude].<br/> Example: ```"coordinates": [0.0, 0.0]```
+`coordinates`   | `Seq[Double]` | The latitude and longitude of the message’s location, as an sequence in the form of [latitude, longitude].<br/> Example: ```"coordinates": [0.0, 0.0]```
 
 #### Get user messages ####
 
