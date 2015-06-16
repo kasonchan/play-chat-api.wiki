@@ -188,8 +188,8 @@ Update the room information
 
 Field           | Type          | Description
 ----------------|---------------|--------------
-`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> _Nullable_.<br/> Valid length range: **0** - **50**.<br/> Example: ```"login": "playchatroom"```
-`privacy`       | `String`      | Privacy setting.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "public"```
+`login`         | `String`      | The user-defined login, handle, or alias that this room identifies themselves with.<br/> _Optional_.<br/> Valid length range: **0** - **50**.<br/> Example: ```"login": "playchatroom"```
+`privacy`       | `String`      | Privacy setting.<br/> _Optional_.<br/> Valid values: `public`, `private`.<br/> Default to `private`.<br/> Example: ```"privacy": "public"```
 
 ##### Request #####
 
