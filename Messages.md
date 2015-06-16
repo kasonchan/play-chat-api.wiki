@@ -144,7 +144,7 @@ Create a new message for the authenticated user
 ###### Route ######
 
 ```
-POST /user/rooms
+POST /user/messages
 ```
 
 ###### Body ######
