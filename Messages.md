@@ -8,10 +8,12 @@ Messages are the basic atomic building block of all things PlayChat.
 Field           | Type          | Description
 ----------------|---------------|--------------
 `owner`         | `String`      | The user-defined login, handle, or alias that indicating who sent this message.<br/> Valid length range: **1** - **50**.<br/> Example: ```"owner": "playchatapi"```
-`users`         | `Seq[User]`  | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": [ { "login" : "a", "read" : true }, { "login" : "playchat", "read" : true } ]```
+`users`         | `Seq[String]` | Sequence of current room users, limited to **100** users.<br/> Example: ```"users": "["a", "playchatapi"]"```
+`reads`         | `Seq[User]`   | Sequence of current room users, limited to **100** users.<br/> When true, indicates that the user has read the message. <br/> Example: ```"users": [ { "login" : "a", "read" : true }, { "login" : "playchat", "read" : true } ]```
 `coordinates`   | `Coordinates` | Represents the geographic location of this message as reported by the user application. The inner coordinates array is formatted as latitude first, then longitude.<br/> *Nullable*.<br/> Example: ```"coordinates": { }```
 `text`          | `String`      | The actual UTF-8 text of the message.<br/> Valid length range: **1** - **1000**.<br/> Example: ```"text": "Hello world!"```
 `created_at`    | `Long`        | The system datetime that the message was created on PlayChat.<br/> Example: ```"created_at": 1432441527583```
+`updated_at`    | `Long`        | The system datetime that the room was updated on PlayChat.<br/> Example: ``` "updated_at": 1432441527583```
 
 ##### User #####
 
@@ -53,7 +55,11 @@ GET /users/:username/messages
 ```
 [  {
     "owner": "playchatapi",
-    "users": [ {
+    "users": [
+      "a",
+      "playchat"
+    ],
+    "reads": [ {
       "login": "a",
       "read": true 
     }, {
@@ -63,6 +69,7 @@ GET /users/:username/messages
     "coordinates": {
       "coordinates": { }
     }
-    "created_at": 1432441529876
+    "created_at": 1432441529876,
+    "updated_at": 1432441529876
 }  ]
 ```
