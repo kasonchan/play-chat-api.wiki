@@ -11,7 +11,25 @@ By default, all requests receive the **v0.1** version of the API.
 
 #### Schema ####
 
-All data is sent and received as JSON.
+All API access is over HTTP, and accessed from the `45.55.86.67:9000/api/v0.1/` All data is sent and received as JSON.
+
+```
+$ curl -i http://45.55.86.67:9000/api/v0.1
+
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self'
+Content-Type: application/json; charset=utf-8
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Permitted-Cross-Domain-Policies: master-only
+X-XSS-Protection: 1; mode=block
+Content-Length: 84
+
+{
+  "current_user_url" : "/api/v0.1/user",
+  "user_url" : "/api/v0.1/users/{user}"
+}
+```
 
 All timestamps are returned in long format:
 
