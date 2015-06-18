@@ -11,7 +11,7 @@ By default, all requests receive the **v0.1** version of the API.
 
 #### Schema ####
 
-All API access is over HTTP, and accessed from the `45.55.86.67:9000/api/v0.1/` All data is sent and received as JSON.
+All API access is over HTTP, and accessed from the `45.55.86.67:9000` All data is sent and received as JSON.
 
 ```
 $ curl -i http://45.55.86.67:9000/api/v0.1
