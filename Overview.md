@@ -17,17 +17,20 @@ All API access is over HTTP, and accessed from the `45.55.86.67:9000` All data i
 $ curl -i http://45.55.86.67:9000/api/v0.1
 
 HTTP/1.1 200 OK
-Content-Security-Policy: default-src 'self'
-Content-Type: application/json; charset=utf-8
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-X-Permitted-Cross-Domain-Policies: master-only
-X-XSS-Protection: 1; mode=block
-Content-Length: 84
+Content-Length → 260
+Content-Security-Policy → default-src 'self'
+Content-Type → application/json; charset=utf-8
+X-Content-Type-Options → nosniff
+X-Frame-Options → DENY
+X-Permitted-Cross-Domain-Policies → master-only
+X-XSS-Protection → 1; mode=block
 
 {
-  "current_user_url" : "/api/v0.1/user",
-  "user_url" : "/api/v0.1/users/{user}"
+    "current_user_url": "/api/v0.1/user",
+    "user_url": "/api/v0.1/users/{user}",
+    "user_rooms_url": "/api/v0.1/user/rooms",
+    "user_messages_url": "/api/v0.1/user/room/messages",
+    "documentation_url": "https://github.com/KasonChan/play-chat-api/wiki"
 }
 ```
 
